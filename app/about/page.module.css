@@ -1,0 +1,240 @@
+/* About Page Layouts */
+.wrapper {
+    background-color: #0D0D0D;
+    color: #F5F5F5;
+    min-height: 100vh;
+    padding-top: var(--space-7);
+    position: relative;
+    z-index: 1;
+}
+
+.subline {
+    font-family: var(--font-mono);
+    color: #737373;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    display: inline-block;
+}
+
+.heroHeadline {
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    color: #F5F5F5;
+}
+
+.supportingCopy {
+    font-size: clamp(1.1rem, 2vw, 1.25rem);
+    max-width: 600px;
+    color: var(--secondary);
+    line-height: 1.6;
+}
+
+.sectionNumber {
+    position: absolute;
+    top: calc(var(--space-6) * -1);
+    left: var(--space-5);
+    font-size: clamp(10rem, 15vw, 15rem);
+    font-weight: 900;
+    color: rgba(255, 255, 255, 0.02);
+    line-height: 0.8;
+    z-index: 0;
+    pointer-events: none;
+    letter-spacing: -0.05em;
+}
+
+.sectionContent {
+    position: relative;
+    z-index: 1;
+}
+
+.contentGrid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: var(--space-7);
+}
+
+@media (max-width: 1024px) {
+    .contentGrid {
+        grid-template-columns: 1fr;
+        gap: var(--space-6);
+    }
+}
+
+.sectionHeadline {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    color: #F5F5F5;
+}
+
+.paragraph {
+    font-size: 1.125rem;
+    color: var(--secondary);
+    line-height: 1.7;
+}
+
+.subsectionHeadline {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #F5F5F5;
+}
+
+.analyticalList {
+    list-style: none;
+}
+
+.analyticalList li {
+    font-size: 1.125rem;
+    color: var(--secondary);
+    line-height: 1.6;
+    padding-bottom: var(--space-4);
+    margin-bottom: var(--space-4);
+    border-bottom: 1px solid var(--border);
+}
+
+.analyticalList li:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.analyticalList strong {
+    color: #FFFFFF;
+    display: block;
+    margin-bottom: var(--space-1);
+    font-size: 1.25rem;
+}
+
+.callout {
+    font-size: 1.25rem;
+    font-weight: 500;
+    padding-left: var(--space-3);
+    border-left: 2px solid #525252;
+    color: #FFFFFF;
+}
+
+.approachBlocks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+}
+
+@media (max-width: 768px) {
+    .approachBlocks {
+        grid-template-columns: 1fr;
+    }
+}
+
+.approachBlock h4 {
+    font-size: 1.125rem;
+    color: #FFFFFF;
+    padding-bottom: var(--space-2);
+    border-bottom: 1px solid var(--border);
+}
+
+.approachBlock p {
+    font-size: 1rem;
+    color: var(--secondary);
+    line-height: 1.6;
+}
+
+.positionSection {
+    background-color: #080808;
+}
+
+.ecosystemMap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 800px;
+    margin: 0 auto;
+    gap: var(--space-5);
+}
+
+@media (max-width: 768px) {
+    .ecosystemMap {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+.ecosystemNode,
+.ecosystemNodeActive {
+    padding: var(--space-6);
+    border: 1px solid var(--border);
+    flex: 1;
+    text-align: center;
+    background-color: #0D0D0D;
+    transition: transform 0.3s ease;
+}
+
+.ecosystemNodeActive {
+    border-color: #525252;
+    background-color: #111111;
+}
+
+.ecosystemNode:hover,
+.ecosystemNodeActive:hover {
+    transform: translateY(-5px);
+}
+
+.ecosystemMap span {
+    color: #737373;
+    display: block;
+}
+
+.ecosystemMap h3 {
+    font-size: 1.5rem;
+    color: #FFFFFF;
+}
+
+.ecosystemMap p {
+    font-size: 1rem;
+    color: var(--secondary);
+}
+
+.connector {
+    width: 60px;
+    height: 1px;
+    background-color: #525252;
+}
+
+@media (max-width: 768px) {
+    .connector {
+        width: 1px;
+        height: 60px;
+        margin: 0 auto;
+    }
+}
+
+.bottomCtaSection {
+    padding-top: var(--space-8);
+}
+
+.bottomCta {
+    text-align: center;
+}
+
+.nextModelLink {
+    font-size: 1.25rem;
+    color: #FFFFFF;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-5);
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.nextModelLink:hover {
+    background-color: #111111;
+    border-color: #525252;
+}
+
+.nextModelLink span {
+    color: #737373;
+}

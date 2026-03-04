@@ -1,0 +1,67 @@
+/* components/layout/layout.module.css */
+
+.section {
+    position: relative;
+    padding: var(--space-9) 0;
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+}
+
+.sectionHero {
+    position: relative;
+    padding: var(--space-10) 0 var(--space-9);
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Mobile scaling rules as per prompt */
+@media (max-width: 768px) {
+    .section {
+        padding: var(--space-7) 0;
+    }
+
+    .sectionHero {
+        padding: var(--space-8) 0 var(--space-7);
+    }
+}
+
+.sectionNoBorder {
+    border-bottom: none;
+}
+
+.container {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+    position: relative;
+    z-index: 1;
+}
+
+.containerNarrow {
+    max-width: var(--reading-width);
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 var(--space-4);
+    }
+}
+
+.stack {
+    display: flex;
+    flex-direction: column;
+}
+
+.stackHorizontal {
+    flex-direction: row;
+    align-items: center;
+}
+
+.stackWrap {
+    flex-wrap: wrap;
+}
